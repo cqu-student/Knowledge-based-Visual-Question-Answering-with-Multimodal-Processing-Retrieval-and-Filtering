@@ -19,6 +19,7 @@ This repository provides the official PyTorch implementation for Wiki-PRF, a nov
 - **(2026.3.3)** Our new work has been accepted to CVPR 2026. If you're interested, please click the [link](https://github.com/cqu-student/CC-VQA) to learn more.
 - **(2026.2.27)** The core training code has been released. Tell me any problem in the issue.
 - **(2026.2.17)** The dataset setting can be found in echosight (https://github.com/Go2Heart/EchoSight)
+- **Wiki entries:** The 100k wiki entries mentioned in the article are randomly selected from the Infoseek dataset. They can be made public and will be released once the corresponding data-release permissions are confirmed.
 - **(2026.2.02)** Model checkpoint released! You can check the Huggingface link to download the model.
 - **(2025.9.19)** 🎉 Our paper (Wiki-PRF) is accepted as **Neurlps 2025**!
 - **(2025.10.17)** 📄 Paper released on arXiv
